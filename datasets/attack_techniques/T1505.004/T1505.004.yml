@@ -10,12 +10,12 @@ mitre_technique:
 datasets:
 - name: pwsh_installediismodules
   path: /datasets/attack_techniques/T1505.004/pwsh_installediismodules.log
-  sourcetype: Pwsh:InstalledIISModules
-  source: powershell://AppCmdModules
+  sourcetype: iis
+  source: iis
 - name: IIS-Configuration-Operational
   path: /datasets/attack_techniques/T1505.004/IIS-Configuration-Operational.log
-  sourcetype: WinEventLog
-  source: WinEventLog:Microsoft-IIS-Configuration/Operational
+  sourcetype: iis
+  source: iis
 - name: 4688_disable_http_logging-windows-security
   path: /datasets/attack_techniques/T1505.004/4688_disable_http_logging-windows-security.log
   sourcetype: XmlWinEventLog
