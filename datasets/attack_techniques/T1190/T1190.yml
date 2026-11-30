@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: exchange_events-json
   path: /datasets/attack_techniques/T1190/exchange_events.json
-  sourcetype: MSExchange:Management
-  source: MSExchange:Management
+  sourcetype: MSWindows:2012:IIS
+  source: MSWindows:2012:IIS

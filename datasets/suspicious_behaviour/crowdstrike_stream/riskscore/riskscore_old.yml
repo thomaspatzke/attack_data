@@ -6,6 +6,6 @@ environment: attack_range
 dataset:
 - https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/suspicious_behaviour/crowdstrike_stream/riskscore/crowdstrike_riskscore_cleaned.log
 sourcetypes:
-- 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'
+- 'crowdstrike:identities'
 references:
 - https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming/
